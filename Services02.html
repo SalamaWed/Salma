@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <p>Our Services</p>
+   <u><h1>We Can Do It</h1></u> 
+   <h2>We tap into over 30 years of Premier Experience, as well as degrees and extensive training in<br> culinary school, event production, destination management, hotel management,  floral and <br>decor design, fashion design, interior design and hospitality management.  We've been <br>recognized by national industry publications including.</h2>
+
+   <div class="main">
+    
+    <div class="card6"></div>
+    <div class="card7"></div>
+    <div class="card8"></div>
+    </div>
+
+    <div class="container">
+  <img src="https://media.istockphoto.com/id/1688098382/photo/closeup-of-indian-wedding-couple-holding-hands.jpg?s=612x612&w=0&k=20&c=ROKeVN0SqN4XvFDrriqYFJDOGxwYubyLNglimwRaPlY=" class="img1">
+  <img src="https://images.unsplash.com/photo-1575921900760-9063dc794e0c?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE0fHx8ZW58MHx8fHx8" class="img2">
+  <img src="https://t4.ftcdn.net/jpg/07/31/57/83/360_F_731578370_gtV3KQUf39Gp44squvImaNCjbjsrIZzn.jpg" class="img3">
+</div>
+</body>
+
+<style>
+
+.container {
+  position: relative;
+}
+
+img {
+  position: absolute;
+  background-color: white;
+  height: 100vh;
+  width: auto;
+}
+
+.img1 {
+  z-index: 30;
+  animation: zoom-in 3s linear;
+  animation-fill-mode: forwards;
+}
+
+.img2 {
+  z-index: 20;
+  animation: zoom-out 3s linear;
+  animation-fill-mode: forwards;
+  animation-delay: 3s;
+}
+
+.img3 {
+  z-index: 10;
+  animation: slide-right 3s linear;
+  animation-fill-mode: forwards;
+  animation-delay: 6s;
+}
+
+
+@keyframes zoom-in {
+  0% {
+    transform: scale(1, 1);
+  }
+  100% {
+    transform: scale(1.1, 1.1);
+    visibility: hidden;
+  }
+}
+
+@keyframes zoom-out {
+  0% {
+    transform: scale(1.1, 1.1);
+  }
+  100% {
+    transform: scale(1, 1);
+    visibility: hidden;
+  }
+}
+
+@keyframes slide-right {
+  0% {
+    transform: scale(1.2, 1.2) translateX(0);
+  }
+  100% {
+    transform: scale(1.2, 1.2) translateX(40px);
+  }
+}
+    
+
+    body{
+      background-color: cornflowerblue;;
+    }
+    
+    
+     p{
+      font-size: 40px;
+      text-align: center;
+      color: black ;
+      
+     }
+    
+    h2{
+      font-size: 15px;
+       color: black;
+      text-align: center;
+    }
+
+    
+     h1{
+        font-size: 50px;
+        color: white;
+        text-align: center;
+      
+      }
+
+
+   
+      .card6{
+        background-image: url(https://i.pinimg.com/474x/19/29/ff/1929ff56c5dedef1553f127f60fab62e.jpg);
+        background-size: cover;
+        border-radius: 50%;
+        
+      }
+
+      .card7{
+        background-image: url(https://media.gettyimages.com/id/1266799425/photo/serving-drinks-for-new-years-party.jpg?s=612x612&w=gi&k=20&c=A8vfxnGbDJM7Mbp-DNykCT64HJyuaz9YV3NNEHINwm8=);
+        background-size: cover;
+        border-radius: 50%;
+      }
+
+      .card8{
+        background-image: url(https://img.freepik.com/premium-photo/beach-party-sunset-with-friends-closed-swimming-pool-with-ocean-view_96943-92.jpg);
+        background-size: cover;
+        border-radius: 50%;
+      }
+       .main div{
+   
+   height: 300px;
+   width: 220px;
+   border: solid;
+   color: white;
+ }
+
+ .main{
+  display: grid;
+  justify-content: center;
+  grid-template-columns: auto auto auto;
+ }
+
+ .container {
+  position: relative;
+}
+
+img {
+  position: absolute;
+  background-color: white;
+  height: 100vh;
+  width: auto;
+}
+
+</style>
+</html>
